@@ -1,5 +1,5 @@
-# prueba
-<!DOCTYPE html>
+
+<index.html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
